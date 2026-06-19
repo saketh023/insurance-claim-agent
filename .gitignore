@@ -1,0 +1,13 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.coverage
+htmlcov/
+output.csv
+submission.zip
+evaluation/sample_output.csv
+evaluation/evaluation_report.md
+.DS_Store
